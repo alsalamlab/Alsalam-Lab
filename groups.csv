@@ -1,0 +1,4 @@
+﻿group_name,group_key,group_id,user_id,role,joined
+lab-staff,key:lab-staff,c504b700-9a79-4099-aee7-82eb206251fd,805264f2-136e-4081-8ac4-2750b3a7e3a7,manager,2026-11-27T01:43:18.342585+00:00
+lab-staff,key:lab-staff,c504b700-9a79-4099-aee7-82eb206251fd,b10083d6-a8a7-4710-91ba-6bc67072cf3e,owner,2026-11-26T08:16:34.845974+00:00
+lab-staff,key:lab-staff,c504b700-9a79-4099-aee7-82eb206251fd,ea6e25f1-20d1-428a-bf39-d952e4de9441,supervisor,2026-11-27T09:57:28.00821+00:00
